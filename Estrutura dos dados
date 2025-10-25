@@ -1,0 +1,23 @@
+"nome_do_livro": {
+  "name": "Nome do Livro",
+  "chapters": número_de_capítulos,
+  "testament": "old" ou "new"
+}
+
+
+
+
+
+
+ Para adicionar mais versículos:
+javascript
+"nome_do_livro": {
+  "número_do_capitulo": {
+    "sigla_da_versao": {
+      "número_do_versículo": "Texto do versículo",
+      "1": "Versículo 1...",
+      "2": "Versículo 2...",
+      // ... mais versículos
+    }
+  }
+}

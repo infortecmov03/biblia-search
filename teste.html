@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Bible JFA</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #f0f2f5;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Teste Bible JFA</h1>
+    <p>Se tudo estiver funcionando, você verá a Bíblia abaixo:</p>
+    
+    <!-- O script criará automaticamente a interface aqui -->
+    
+    <script src="bible-jfa-fixed.js"></script>
+    
+    <script>
+        console.log('✅ Script carregado com sucesso!');
+    </script>
+
+
+<script>
+        // Exemplo de uso customizado (opcional)
+        const minhaBiblia = new BibleJFA({
+            container: '#meu-container',
+            initialLanguage: 'pt',
+           initialVersion: 'nvi',
+             initialBook: 'john',
+             initialChapter: 3
+         });
+    </script>
+</body>
+</html>

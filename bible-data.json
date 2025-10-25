@@ -1,0 +1,221 @@
+{
+  "languages": {
+    "pt": "Português",
+    "en": "English", 
+    "es": "Español"
+  },
+  "versions": {
+    "acf": {
+      "name": "Almeida Corrigida Fiel",
+      "language": "pt"
+    },
+    "nvi": {
+      "name": "Nova Versão Internacional",
+      "language": "pt"
+    },
+    "ara": {
+      "name": "Almeida Revista e Atualizada",
+      "language": "pt"
+    },
+    "kjv": {
+      "name": "King James Version",
+      "language": "en"
+    },
+    "nkjv": {
+      "name": "New King James Version",
+      "language": "en"
+    },
+    "rv1960": {
+      "name": "Reina-Valera 1960",
+      "language": "es"
+    }
+  },
+  "books": {
+    "genesis": { "name": "Gênesis", "chapters": 50, "testament": "old" },
+    "exodus": { "name": "Êxodo", "chapters": 40, "testament": "old" },
+    "leviticus": { "name": "Levítico", "chapters": 27, "testament": "old" },
+    "numbers": { "name": "Números", "chapters": 36, "testament": "old" },
+    "deuteronomy": { "name": "Deuteronômio", "chapters": 34, "testament": "old" },
+    "joshua": { "name": "Josué", "chapters": 24, "testament": "old" },
+    "judges": { "name": "Juízes", "chapters": 21, "testament": "old" },
+    "ruth": { "name": "Rute", "chapters": 4, "testament": "old" },
+    "1samuel": { "name": "1 Samuel", "chapters": 31, "testament": "old" },
+    "2samuel": { "name": "2 Samuel", "chapters": 24, "testament": "old" },
+    "1kings": { "name": "1 Reis", "chapters": 22, "testament": "old" },
+    "2kings": { "name": "2 Reis", "chapters": 25, "testament": "old" },
+    "1chronicles": { "name": "1 Crônicas", "chapters": 29, "testament": "old" },
+    "2chronicles": { "name": "2 Crônicas", "chapters": 36, "testament": "old" },
+    "ezra": { "name": "Esdras", "chapters": 10, "testament": "old" },
+    "nehemiah": { "name": "Neemias", "chapters": 13, "testament": "old" },
+    "esther": { "name": "Ester", "chapters": 10, "testament": "old" },
+    "job": { "name": "Jó", "chapters": 42, "testament": "old" },
+    "psalms": { "name": "Salmos", "chapters": 150, "testament": "old" },
+    "proverbs": { "name": "Provérbios", "chapters": 31, "testament": "old" },
+    "ecclesiastes": { "name": "Eclesiastes", "chapters": 12, "testament": "old" },
+    "song": { "name": "Cânticos", "chapters": 8, "testament": "old" },
+    "isaiah": { "name": "Isaías", "chapters": 66, "testament": "old" },
+    "jeremiah": { "name": "Jeremias", "chapters": 52, "testament": "old" },
+    "lamentations": { "name": "Lamentações", "chapters": 5, "testament": "old" },
+    "ezekiel": { "name": "Ezequiel", "chapters": 48, "testament": "old" },
+    "daniel": { "name": "Daniel", "chapters": 12, "testament": "old" },
+    "hosea": { "name": "Oséias", "chapters": 14, "testament": "old" },
+    "joel": { "name": "Joel", "chapters": 3, "testament": "old" },
+    "amos": { "name": "Amós", "chapters": 9, "testament": "old" },
+    "obadiah": { "name": "Obadias", "chapters": 1, "testament": "old" },
+    "jonah": { "name": "Jonas", "chapters": 4, "testament": "old" },
+    "micah": { "name": "Miquéias", "chapters": 7, "testament": "old" },
+    "nahum": { "name": "Naum", "chapters": 3, "testament": "old" },
+    "habakkuk": { "name": "Habacuque", "chapters": 3, "testament": "old" },
+    "zephaniah": { "name": "Sofonias", "chapters": 3, "testament": "old" },
+    "haggai": { "name": "Ageu", "chapters": 2, "testament": "old" },
+    "zechariah": { "name": "Zacarias", "chapters": 14, "testament": "old" },
+    "malachi": { "name": "Malaquias", "chapters": 4, "testament": "old" },
+    "matthew": { "name": "Mateus", "chapters": 28, "testament": "new" },
+    "mark": { "name": "Marcos", "chapters": 16, "testament": "new" },
+    "luke": { "name": "Lucas", "chapters": 24, "testament": "new" },
+    "john": { "name": "João", "chapters": 21, "testament": "new" },
+    "acts": { "name": "Atos", "chapters": 28, "testament": "new" },
+    "romans": { "name": "Romanos", "chapters": 16, "testament": "new" },
+    "1corinthians": { "name": "1 Coríntios", "chapters": 16, "testament": "new" },
+    "2corinthians": { "name": "2 Coríntios", "chapters": 13, "testament": "new" },
+    "galatians": { "name": "Gálatas", "chapters": 6, "testament": "new" },
+    "ephesians": { "name": "Efésios", "chapters": 6, "testament": "new" },
+    "philippians": { "name": "Filipenses", "chapters": 4, "testament": "new" },
+    "colossians": { "name": "Colossenses", "chapters": 4, "testament": "new" },
+    "1thessalonians": { "name": "1 Tessalonicenses", "chapters": 5, "testament": "new" },
+    "2thessalonians": { "name": "2 Tessalonicenses", "chapters": 3, "testament": "new" },
+    "1timothy": { "name": "1 Timóteo", "chapters": 6, "testament": "new" },
+    "2timothy": { "name": "2 Timóteo", "chapters": 4, "testament": "new" },
+    "titus": { "name": "Tito", "chapters": 3, "testament": "new" },
+    "philemon": { "name": "Filemom", "chapters": 1, "testament": "new" },
+    "hebrews": { "name": "Hebreus", "chapters": 13, "testament": "new" },
+    "james": { "name": "Tiago", "chapters": 5, "testament": "new" },
+    "1peter": { "name": "1 Pedro", "chapters": 5, "testament": "new" },
+    "2peter": { "name": "2 Pedro", "chapters": 3, "testament": "new" },
+    "1john": { "name": "1 João", "chapters": 5, "testament": "new" },
+    "2john": { "name": "2 João", "chapters": 1, "testament": "new" },
+    "3john": { "name": "3 João", "chapters": 1, "testament": "new" },
+    "jude": { "name": "Judas", "chapters": 1, "testament": "new" },
+    "revelation": { "name": "Apocalipse", "chapters": 22, "testament": "new" }
+  },
+  "verses": {
+    "genesis": {
+      "1": {
+        "acf": {
+          "1": "No princípio, criou Deus os céus e a terra.",
+          "2": "E a terra era sem forma e vazia; e havia trevas sobre a face do abismo; e o Espírito de Deus se movia sobre a face das águas.",
+          "3": "E disse Deus: Haja luz; e houve luz.",
+          "4": "E viu Deus que era boa a luz; e fez Deus separação entre a luz e as trevas.",
+          "5": "E Deus chamou à luz Dia; e às trevas chamou Noite. E foi a tarde e a manhã: o dia primeiro."
+        },
+        "nvi": {
+          "1": "No princípio Deus criou os céus e a terra.",
+          "2": "Era a terra sem forma e vazia; trevas cobriam a face do abismo, e o Espírito de Deus se movia sobre a face das águas.",
+          "3": "Disse Deus: 'Haja luz', e houve luz.",
+          "4": "Deus viu que a luz era boa, e separou a luz das trevas.",
+          "5": "Deus chamou à luz 'dia' e às trevas chamou 'noite'. Passaram-se a tarde e a manhã; esse foi o primeiro dia."
+        },
+        "kjv": {
+          "1": "In the beginning God created the heaven and the earth.",
+          "2": "And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters.",
+          "3": "And God said, Let there be light: and there was light.",
+          "4": "And God saw the light, that it was good: and God divided the light from the darkness.",
+          "5": "And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day."
+        }
+      }
+    },
+    "exodus": {
+      "1": {
+        "acf": {
+          "1": "Estes pois são os nomes dos filhos de Israel, que entraram no Egito com Jacó; cada um entrou com sua casa:",
+          "2": "Rúben, Simeão, Levi, e Judá;",
+          "3": "Issacar, Zebulom, e Benjamim;"
+        },
+        "nvi": {
+          "1": "Estes são os nomes dos filhos de Israel que entraram com Jacó no Egito, cada um com sua respectiva família:",
+          "2": "Rúben, Simeão, Levi e Judá;",
+          "3": "Issacar, Zebulom e Benjamim;"
+        }
+      }
+    },
+    "psalms": {
+      "1": {
+        "acf": {
+          "1": "Bem-aventurado o homem que não anda segundo o conselho dos ímpios, nem se detém no caminho dos pecadores, nem se assenta na roda dos escarnecedores.",
+          "2": "Antes tem o seu prazer na lei do SENHOR, e na sua lei medita de dia e de noite.",
+          "3": "Pois será como a árvore plantada junto a ribeiros de águas, a qual dá o seu fruto no seu tempo; as suas folhas não cairão, e tudo quanto fizer prosperará."
+        },
+        "nvi": {
+          "1": "Como é feliz aquele que não segue o conselho dos ímpios, não imita a conduta dos pecadores, nem se assenta na roda dos zombadores!",
+          "2": "Ao contrário, sua satisfação está na lei do Senhor, e nessa lei medita dia e noite.",
+          "3": "É como árvore plantada à beira de águas correntes: Dá fruto no tempo certo e suas folhas não murcham. Tudo o que ele faz prospera!"
+        }
+      },
+      "23": {
+        "acf": {
+          "1": "O SENHOR é o meu pastor, nada me faltará.",
+          "2": "Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas.",
+          "3": "Refrigera a minha alma; guia-me pelas veredas da justiça, por amor do seu nome."
+        },
+        "nvi": {
+          "1": "O Senhor é o meu pastor; de nada terei falta.",
+          "2": "Em verdes pastagens me faz repousar e me conduz a águas tranquilas;",
+          "3": "restaura-me o vigor. Guia-me nas veredas da justiça por amor do seu nome."
+        }
+      }
+    },
+    "matthew": {
+      "1": {
+        "acf": {
+          "1": "Livro da geração de Jesus Cristo, filho de Davi, filho de Abraão.",
+          "2": "Abraão gerou a Isaque; e Isaque gerou a Jacó; e Jacó gerou a Judá e a seus irmãos;",
+          "3": "E Judá gerou, de Tamar, a Perez e a Zerá; e Perez gerou a Esrom; e Esrom gerou a Arão;"
+        },
+        "nvi": {
+          "1": "Registro da genealogia de Jesus Cristo, filho de Davi, filho de Abraão:",
+          "2": "Abraão gerou Isaque; Isaque gerou Jacó; Jacó gerou Judá e seus irmãos;",
+          "3": "Judá gerou Perez e Zerá, cuja mãe foi Tamar; Perez gerou Esrom; Esrom gerou Arão;"
+        }
+      }
+    },
+    "john": {
+      "1": {
+        "acf": {
+          "1": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.",
+          "2": "Ele estava no princípio com Deus.",
+          "3": "Todas as coisas foram feitas por ele, e sem ele nada do que foi feito se fez."
+        },
+        "nvi": {
+          "1": "No princípio era aquele que é a Palavra. Ele estava com Deus, e era Deus.",
+          "2": "Ele estava com Deus no princípio.",
+          "3": "Todas as coisas foram feitas por intermédio dele; sem ele, nada do que existe teria sido feito."
+        }
+      },
+      "3": {
+        "acf": {
+          "16": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna."
+        },
+        "nvi": {
+          "16": "Porque Deus tanto amou o mundo que deu o seu Filho Unigênito, para que todo o que nele crer não pereça, mas tenha a vida eterna."
+        },
+        "kjv": {
+          "16": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+        }
+      }
+    },
+    "revelation": {
+      "1": {
+        "acf": {
+          "1": "Revelação de Jesus Cristo, a qual Deus lhe deu, para mostrar aos seus servos as coisas que brevemente devem acontecer; e pelo seu anjo as enviou, e as notificou a João seu servo;",
+          "2": "O qual testificou da palavra de Deus, e do testemunho de Jesus Cristo, e de tudo o que tem visto.",
+          "3": "Bem-aventurado aquele que lê, e os que ouvem as palavras desta profecia, e guardam as coisas que nela estão escritas; porque o tempo está próximo."
+        },
+        "nvi": {
+          "1": "Revelação de Jesus Cristo, que Deus lhe deu para mostrar aos seus servos o que em breve há de acontecer. Ele enviou o seu anjo para torná-la conhecida ao seu servo João,",
+          "2": "que dá testemunho de tudo o que viu, isto é, a palavra de Deus e o testemunho de Jesus Cristo.",
+          "3": "Bem-aventurado aquele que lê as palavras desta profecia e bem-aventurados aqueles que ouvem e guardam o que nela está escrito, porque o tempo está próximo."
+        }
+      }
+    }
+  }
+}
